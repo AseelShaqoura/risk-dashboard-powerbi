@@ -1,0 +1,29 @@
+{
+  "name": "Risk Dashboard Arabic",
+  "dataColors": ["#17324D", "#3B82C4", "#0F9D9A", "#F59E0B", "#D9534F", "#8064A2", "#2E9B68"],
+  "good": "#2E9B68",
+  "neutral": "#F59E0B",
+  "bad": "#D9534F",
+  "minimum": "#E8F1F6",
+  "center": "#F59E0B",
+  "maximum": "#D9534F",
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#17324D",
+  "textClasses": {
+    "callout": {"fontFace": "Arial", "fontSize": 28, "color": "#17324D"},
+    "title": {"fontFace": "Arial", "fontSize": 14, "color": "#17324D"},
+    "header": {"fontFace": "Arial", "fontSize": 11, "color": "#1F2937"},
+    "label": {"fontFace": "Arial", "fontSize": 10, "color": "#1F2937"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontFamily": [{"value": "Arial"}],
+        "title": [{"show": true, "fontFamily": "Arial", "fontSize": 13, "fontColor": {"solid": {"color": "#17324D"}}}],
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#D9E4EC"}}, "radius": 6}]
+      }
+    }
+  }
+}
